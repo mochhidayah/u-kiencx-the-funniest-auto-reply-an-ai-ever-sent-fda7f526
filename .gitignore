@@ -1,0 +1,5 @@
+node_modules/
+output/
+*.log
+.DS_Store
+# jablud-build-note: local smoke runs leave their entry.txt in output/ on purpose
